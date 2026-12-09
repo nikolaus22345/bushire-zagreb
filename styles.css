@@ -75,8 +75,8 @@ form.quote input:focus,form.quote select:focus,form.quote textarea:focus,.qbar i
 .cb{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}.cb h2{color:#fff;margin:0 0 8px}.cb p{margin:0;color:#f3dfe2;font-size:18px}
 .cb-links{display:flex;gap:12px;flex-wrap:wrap}
 footer.site{background:var(--night);color:#a8a2ab;padding:64px 0 28px;font-size:15.5px}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}.fcols p{margin-top:16px}
-footer h4{color:#fff;font:600 13px "Source Sans 3",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
+.fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr;gap:32px}.fcols p{margin-top:16px}
+footer h4,footer .fh{color:#fff;font:600 13px "Source Sans 3",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
 footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:8px}footer address{font-style:normal}
 footer a{color:#e4dfe6;text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
 .legal{border-top:1px solid #2e2a31;margin-top:44px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px}
@@ -95,3 +95,9 @@ footer a{color:#e4dfe6;text-decoration:none}footer a:hover{color:#fff;text-decor
 @media(max-width:600px){.qbar{grid-template-columns:1fr}.proof{gap:14px 24px}.prices td,.prices th{padding:12px 10px}.prices td:nth-child(2),.prices th:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .fstatus{margin:0;font-weight:600;min-height:1.4em}.fstatus.ok{color:#1f6f3e}.fstatus.err{color:var(--red)}
+/* landing pages */
+.crumbs a{color:#fff}
+table.facts{max-width:560px}.facts caption{text-align:left;font:600 12.5px "Source Sans 3",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 0 8px}
+.facts th{border-bottom:1px solid var(--line);font-size:13px;width:44%}.facts td:last-child{text-align:left;white-space:normal}
+.prices.all td:last-child{white-space:normal}
+@media(max-width:600px){.prices.all td:nth-child(2),.prices.all th:nth-child(2){display:table-cell}}
